@@ -31,6 +31,7 @@ a) If retrain is choosen and data is entered manually:
 <br>
 • Create a empty dictionary.
 <br>
+<br>
 • Call word function:
 
     • Split the data into individual word.
