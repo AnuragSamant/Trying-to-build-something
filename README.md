@@ -136,7 +136,8 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 => It calls a "encoding" function with "res" and "amer".
-
+<br>
+<br>
 • A empty dictionary called "deco" will be created.
 
 • Calling "tokenid" function with "deco" and "res"
@@ -195,7 +196,8 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • Create a empty list "embedding".
-
+<br>
+<br>
 • Number of row in matrix = Number of words in vocabulary:
 
     • "ro" empty list to save each row 10 columns.
@@ -216,7 +218,8 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • "ret_embed" : Empty list
-
+<br>
+<br>
 • For i in token id:
  
     => "ret_embed" add "eov[i]" row.
@@ -232,7 +235,8 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • Empty list named "weight"
-
+<br>
+<br>
 • Row (i) = Number of column in vocabulary.
 
 • Empty list "col" to save weight of each row.
@@ -253,7 +257,8 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • "Sum_list" : Empty list
-
+<br>
+<br>
 • "embed count" = len(eov) # Number of row / Number of time it need to perform the loop.
 
 • while (tc = 0 < embedcount):
@@ -284,7 +289,8 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • Call "ReLU" function with "sums" store result in "relu" variable.
-
+<br>
+<br>
 • "h_calc" : Empty list
 
 • temp = number of neuron row.
