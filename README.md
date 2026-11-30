@@ -5,6 +5,7 @@ Line by Line documentation:
 ☆=>try block:
 a) Ask if you want to train model again?
 b) If yes ask for if you want to enter new data. Yes will open "data.txt" file and add new data to it. Then ask to increase iteration size. If yes change iteration size else use default 1500 size.
+
 • The function will work same for both condition just change of iteration.
 c) If NO, Load the pre train data directly from training.json
 
