@@ -23,7 +23,8 @@ a) If retrain is choosen and data is entered manually:
     
     • If yes then use new size and call tokenize function with data in of "data.txt" else just use "data.txt" data with default iteration.
 
-
+<br>
+<br>
 => Tokenize function:
 
 • Create a empty dictionary.
@@ -126,7 +127,8 @@ a) If retrain is choosen and data is entered manually:
 
 b) If instead of all this the retrain option is not chosen then it will directly load "training.json" file and fetch "vocab" and "all_merge".
 
-
+<br>
+<br>
 ☆=> Tokenizer part: In the previous part we fetched "vocab" and "all_merge". In
 tokenization part the vocab become "res" and "all_merge" become "amer".
 
@@ -174,17 +176,19 @@ tokenization part the vocab become "res" and "all_merge" become "amer".
 
 • return "encode","deco".
 
-
+<br>
+<br>
 ☆=> Tokenizer record is saved into variable "dictio" as result.
 
-
+<br>
+<br>
 ☆=> A variable "res" is used to load data insted of "training.json".
 
-
+<br>
+<br>
 ☆=> Embedding the vocabulary ("res") into 2D matrix by calling function with "res" and saving in "eov" matrix.
 
 • Create a empty list "embedding".
-
 
 • Number of row in matrix = Number of words in vocabulary:
 
@@ -200,7 +204,8 @@ tokenization part the vocab become "res" and "all_merge" become "amer".
 
 • return the whole vocabulary embedding.
 
-
+<br>
+<br>
 ☆=> Using Variable "eou" to save the embedding created for token created using user input. It is done using "user_e" function by using "code" : all token id, with "eov".
 
 • "ret_embed" : Empty list
@@ -214,7 +219,8 @@ tokenization part the vocab become "res" and "all_merge" become "amer".
 # Changed 2 call of initial to 1
 # Don't use row variable, res is enough
 
-
+<br>
+<br>
 ☆=> Creating a weight matrix using "weights" function and save result in "initial" variable.
 
 • Empty list named "weight"
@@ -233,7 +239,8 @@ tokenization part the vocab become "res" and "all_merge" become "amer".
 
 • return "weight".
 
-
+<br>
+<br>
 ☆=> A variable "sums" to call "sum_layer" function and save result in it. Function will use "eov" and "initial"
 
 • "Sum_list" : Empty list
@@ -262,7 +269,8 @@ tokenization part the vocab become "res" and "all_merge" become "amer".
 
 • return sum_list # Result of each column sum for each embedding.
 
-
+<br>
+<br>
 ☆=> Using ReLU to convert the sum of column neuron.
 
 • Call "ReLU" function with "sums" store result in "relu" variable.
