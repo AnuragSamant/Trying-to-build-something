@@ -13,6 +13,7 @@ b) If yes ask for if you want to enter new data. Yes will open "data.txt" file a
 c) If NO, Load the pre train data directly from training.json
 
 
+
 ☆=> Work flow of during all this:
 
 a) If retrain is choosen and data is entered manually:
