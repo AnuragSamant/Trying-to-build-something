@@ -4,66 +4,121 @@ Line by Line documentation:
 
 ☆=>try block:
 a) Ask if you want to train model again?
+
 b) If yes ask for if you want to enter new data. Yes will open "data.txt" file and add new data to it. Then ask to increase iteration size. If yes change iteration size else use default 1500 size.
 
 • The function will work same for both condition just change of iteration.
+
 c) If NO, Load the pre train data directly from training.json
 
 ☆=> Work flow of during all this:
+
 a) If retrain is choosen and data is entered manually
+ 
   • Opens "data.txt"
+ 
   • Check if iteration is updated or not.
+ 
   • If yes then use new size and call tokenize function with data in of "data.txt" else just use "data.txt" data with default iteration.
 
 => Tokenize function:
+
 • Create a empty dictionary.
+
 • Call word function
+ 
   • Split the data into individual word.
+ 
   • Take each word encode it in utf-8 and convert it to list.
+  
   • Add "</w>" to end of word. It act as a breakpoint for word to tell the word end here.
+  
   • Convert each word to string.
+  
   • It convert the result to different character Ex: Hello. It will become ["H","e","l","l","o"].
+  
   • Convert the result to tuple. ("H","e"...)
+  
   • Add the tuple to a dictionary the key is the tuple and in value it store it's count. If the word exist increase count.
+
 • Create a empty tuple which only store unique character.
+
 • Takes each key from dictionary and add them to the empty unique tuple.
+
 • Create a "vocab" variable which store all the data into it as a list. The data is sorted in nature.
+
 • Add "<unk>" to "vocab" index 0 so that it can be used in the unknown character classification.
+
 • Create a "allmerge" list to save all combination.
+
 • The loop start with size according to condition.
+
 • Create a dictionary named "Frequency" to store count of each word appearence.
+
 • Call a function called "frequency".
+
   =>This Function will use "word_dict" dictionary and update "Frequencies" dictionary overtime.
+  
   => For each key and value in "worddict".
+  
   => For range of each word count.
+  
   => pair: Add i and i+1 index element together.
+  
   => Save it to "frequencies" dictionary with count. Increase count if pair exist.
+  
   => Repeat it untill it reach last character / len size.
+
 • If "frequencies" variable is empty then break.
+
 • Create a "newg" empty list.
+
 • Call function named "pair" with "frequencies" dictionary and "newg" list.
+
   => "maxy": Stores highest value in "frequencies" values.
+  
   => If frequencies max is less than 1 return.
+  
   => Else create a "candidates" variable save keys with matching count of "max".
+  
   => Sort the data in "candidates".
+  
   => Add the data to "newg".(Only keys.)
+
 • The "newg" contains data add the merges to "all_merge" list.
+
 • Update "word_dict" variable by calling "merge" function.
+
   => This function use old "word_dict", use "newg[0]" keys and old "vocab" vocabulary.
+  
   => Save the "newg" data into "first","second" variable.
+  
   => If </w> is in "first" or "second" repelace it with " " and add both word as "first" + "second".
+  
   => If the combination is not in "vocab" add it to "vocab".
+  
   => Create a dictionary named "new_word_dict"
+  
   => For key and value in "word_dict".
+  
     • Create a empty list "new_word".
+    
     • While i = 0 less than number of keys.
+    
     • If the key[i] index is equal to "first" and key[i+1] index is equal to "second" while in the loop add the "combined" to "new_word". Increase i by 2.
+    
     • Else add key[i] to "new_word" and i += 1
+  
   => convert "new_word" to tuple.
+  
   => "new_word_dict" key = tupled "new_word" and value = word count.
+  
   => return "new_word_dict"
+
 • After certain loop if all data is processed as required, "frequencies" become 0, no extra loop so on. Loop auto ends after required times.
+
 • As loop end take the "vocab" and "all_merge" to a "training.json" file and save it there. This will work as training data.
+
 • return "vocab" and "allmerge"
 
 b) If instead of all this the retrain option is not chosen then it will directly load "training.json" file and fetch "vocab" and "all_merge".
