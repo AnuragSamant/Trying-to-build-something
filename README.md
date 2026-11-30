@@ -15,6 +15,7 @@ c) If NO, Load the pre train data directly from training.json
 <br>
 ☆=> Work flow of during all this:
 <br>
+<br>
 a) If retrain is choosen and data is entered manually:
 
     • Opens "data.txt"
