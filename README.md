@@ -4,11 +4,13 @@
 ☆=> try block:
 
 a) Ask if you want to train model again?
-
+<br>
+<br>
 b) If yes ask for if you want to enter new data. Yes will open "data.txt" file and add new data to it. Then ask to increase iteration size. If yes change iteration size else use default 1500 size.
   
   • The function will work same for both condition just change of iteration.
-
+<br>
+<br>
 c) If NO, Load the pre train data directly from training.json
 
 <br>
@@ -139,11 +141,14 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • A empty dictionary called "deco" will be created.
-
+<br>
+<br>
 • Calling "tokenid" function with "deco" and "res"
-
+<br>
+<br>
 • Take each element in "res" and store them with sequential indexing from 0 to n. The data is stored as Key = Data, Value = Sequential number in "deco" dictionary.
-
+<br>
+<br>
 • A variable "encode" is used to call "encode text" function with "amer", "res", "deco" and save result in "encode":
 
     • Take user input.
@@ -182,12 +187,16 @@ b) If instead of all this the retrain option is not chosen then it will directly
 
 <br>
 <br>
+<br>
+<br>
 ☆=> Tokenizer record is saved into variable "dictio" as result.
+
 <br>
 <br>
 <br>
 <br>
 ☆=> A variable "res" is used to load data insted of "training.json".
+
 <br>
 <br>
 <br>
@@ -214,7 +223,7 @@ b) If instead of all this the retrain option is not chosen then it will directly
 
 <br>
 <br>
-☆=> Using Variable "eou" to save the embedding created for token created using user input. It is done using "user_e" function by using "code" : all token id, with "eov".
+☆=> Using Variable "eou" to save the embedding created for token created using user input. It is done using "user_e" function by using "code" all token id, with "eov".
 <br>
 <br>
 • "ret_embed" : Empty list
@@ -238,9 +247,11 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • Row (i) = Number of column in vocabulary.
-
+<br>
+<br>
 • Empty list "col" to save weight of each row.
-
+<br>
+<br>
 • Column (i) = Number of neuron point of output user want:
  
     => "ran_wei" = random weight -0.5 to 0.5.
@@ -260,7 +271,8 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • "embed count" = len(eov) # Number of row / Number of time it need to perform the loop.
-
+<br>
+<br>
 • while (tc = 0 < embedcount):
     
     • "col_count" : Empty list
@@ -292,9 +304,11 @@ b) If instead of all this the retrain option is not chosen then it will directly
 <br>
 <br>
 • "h_calc" : Empty list
-
+<br>
+<br>
 • temp = number of neuron row.
-
+<br>
+<br>
 • While (tc < temp):
   
     • "new" : Empty list
