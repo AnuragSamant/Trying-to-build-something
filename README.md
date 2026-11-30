@@ -14,12 +14,12 @@ c) If NO, Load the pre train data directly from training.json
 ☆=> Work flow of during all this:
 
 a) If retrain is choosen and data is entered manually
+  
+   • Opens "data.txt"
  
-  • Opens "data.txt"
+   • Check if iteration is updated or not.
  
-  • Check if iteration is updated or not.
- 
-  • If yes then use new size and call tokenize function with data in of "data.txt" else just use "data.txt" data with default iteration.
+   • If yes then use new size and call tokenize function with data in of "data.txt" else just use "data.txt" data with default iteration.
 
 => Tokenize function:
 
