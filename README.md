@@ -28,7 +28,6 @@ a) If retrain is choosen and data is entered manually:
 <br>
 => Tokenize function:
 <br>
-<br>
 • Create a empty dictionary.
 
 • Call word function:
